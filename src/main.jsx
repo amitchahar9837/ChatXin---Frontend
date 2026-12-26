@@ -9,7 +9,7 @@ import { VideoCallProvider } from "./components/chat/VideoCallContext.jsx";
 import eruda from "eruda";
 import VideoCallModal from "./components/VideoCallModal.jsx";
 
-eruda.init();
+//eruda.init();
 ReactDOM.createRoot(document.getElementById("root")).render(
   // <React.StrictMode>
   <Provider store={store}>
